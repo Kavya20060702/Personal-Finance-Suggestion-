@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaveSmart - Family Budget Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>💰 SaveSmart - Family Budget Planner</h1>
+  </header>
+  <main>
+    <!-- Left Panel: Inputs -->
+    <section>
+      <h2>Enter Monthly Details</h2>
+      <label>Monthly Income (₹):</label>
+      <input type="number" id="income">
+
+      <label>Yearly Savings Goal (₹):</label>
+      <input type="number" id="savingsGoal">
+
+      <label>Groceries Expense (₹):</label>
+      <input type="number" id="groceries">
+
+      <label>Rent Expense (₹):</label>
+      <input type="number" id="rent">
+
+      <label>Transport Expense (₹):</label>
+      <input type="number" id="transport">
+
+      <label>Extra Expenses (₹):</label>
+      <input type="number" id="extra">
+
+      <button onclick="calculate()">Calculate</button>
+      <button onclick="saveMonth()">Save Month</button>
+      <button onclick="downloadPDF()">Download PDF</button>
+      <button onclick="resetData()">Reset Data</button>
+    </section>
+
+    <!-- Right Panel: Results -->
+    <section>
+      <h2>Results</h2>
+      <div class="results" id="resultsText">Enter details and click Calculate</div>
+      <canvas id="chart" width="400" height="200"></canvas>
+      <h3>Yearly Overview</h3>
+      <canvas id="yearlyChart" width="400" height="200"></canvas>
+    </section>
+  </main>
+
+  <!-- Link JS at the end so HTML loads first -->
+  <script src="script.js"></script>
+</body>
+</html>
